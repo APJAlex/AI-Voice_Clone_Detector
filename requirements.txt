@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+websockets
+python-multipart
+librosa
+soundfile
+numpy
+torch
+transformers

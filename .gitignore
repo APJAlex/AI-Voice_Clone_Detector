@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Hugging Face / Transformers caches
+.cache/
+
+# Output artifacts
+outputs/
+*.pt
+*.bin
